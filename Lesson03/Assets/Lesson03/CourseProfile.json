@@ -1,0 +1,8 @@
+{
+  "day": 3,
+  "role": "Student",
+  "title": "블록 수집과 인벤토리",
+  "featureLevel": "inventory",
+  "expectedTodoCount": 7,
+  "controls": "WASD 이동 | 좌클릭 수집 | 숫자 1~5 슬롯 선택"
+}

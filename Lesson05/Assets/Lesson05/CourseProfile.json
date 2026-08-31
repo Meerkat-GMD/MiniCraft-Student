@@ -1,0 +1,8 @@
+{
+  "day": 5,
+  "role": "Student",
+  "title": "미니크래프트 완성",
+  "featureLevel": "feedback",
+  "expectedTodoCount": 1,
+  "controls": "이동 | 파기 | 수집 | 슬롯 선택 | 설치 | 효과음과 파티클"
+}

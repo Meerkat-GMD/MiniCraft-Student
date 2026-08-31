@@ -1,0 +1,10 @@
+{
+  "name": "MiniCraft.Course.PlayMode.Tests",
+  "rootNamespace": "MiniCraft.Course.Tests",
+  "references": [
+    "MiniCraft.Runtime"
+  ],
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ]
+}

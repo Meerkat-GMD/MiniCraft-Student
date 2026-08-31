@@ -1,0 +1,11 @@
+{
+  "name": "MiniCraft.Course.Editor",
+  "rootNamespace": "MiniCraft.Course.Editor",
+  "references": [
+    "MiniCraft.Runtime",
+    "UnityEngine.UI"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ]
+}

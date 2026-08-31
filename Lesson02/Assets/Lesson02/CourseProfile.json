@@ -1,0 +1,8 @@
+{
+  "day": 2,
+  "role": "Student",
+  "title": "블록 채굴",
+  "featureLevel": "mining",
+  "expectedTodoCount": 2,
+  "controls": "WASD 이동 | 마우스 시점 | Space 점프 | 좌클릭 블록 파기"
+}

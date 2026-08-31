@@ -1,0 +1,8 @@
+{
+  "day": 4,
+  "role": "Student",
+  "title": "블록 건축",
+  "featureLevel": "placement",
+  "expectedTodoCount": 3,
+  "controls": "좌클릭 수집 | 숫자 1~5 선택 | 우클릭 블록 설치"
+}

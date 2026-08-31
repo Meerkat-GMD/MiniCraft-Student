@@ -1,0 +1,8 @@
+{
+  "name": "MiniCraft.Runtime",
+  "rootNamespace": "MiniCraft",
+  "references": [
+    "UnityEngine.UI"
+  ],
+  "autoReferenced": true
+}
