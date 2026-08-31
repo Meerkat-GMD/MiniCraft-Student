@@ -3,6 +3,6 @@
   "role": "Student",
   "title": "블록 월드 탐험",
   "featureLevel": "movement",
-  "expectedTodoCount": 3,
+  "expectedTodoCount": 0,
   "controls": "WASD 이동 | 마우스 시점 | Space 점프 | Esc 커서 해제"
 }
