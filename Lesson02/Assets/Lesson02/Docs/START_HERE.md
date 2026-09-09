@@ -1,10 +1,8 @@
 # MiniCraft Student Lesson 2
 
-이 폴더는 독립 Unity 프로젝트입니다. 이전 Day 프로젝트의 파일을 복사하지 마세요.
-
-- Unity: 6000.5.3f1
+- Unity: 6000.3.23f1
 - Scene: `Assets/Lesson02/Scenes/MiniCraft.unity`
-- 오늘 결과물: 블록 채굴
-- 조작: WASD 이동 | 마우스 시점 | Space 점프 | 좌클릭 블록 파기
+- 운영 목표: 휴식 제외 5시간. 실제 소요 시간은 미검증 추정입니다.
+- [FLOW](FLOW.md) → [기초편](FOUNDATION.md) → [새 기능 확장편](EXPANSION.md)
 
-Student 프로젝트는 TODO를 작성하기 전에도 컴파일되고 Play Mode가 실행됩니다.
+시간 누적과 취소, 맨손/곡괭이, 내구도와 수리, 진행도 HUD, 중복 입력 차단을 함께 구현합니다. 학생용은 이전 차시 확장까지, 교사용은 오늘 확장까지 포함합니다. 오늘 새 파일은 확장편 순서로 만들고 기존 메서드는 해당 단계에서만 교체합니다.

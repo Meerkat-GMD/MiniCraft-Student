@@ -35,7 +35,7 @@ namespace MiniCraft
                 return;
             }
 
-            if (Input.GetMouseButtonDown(0))
+            if (Input.GetMouseButtonDown(0) && GetComponent<MiningController>() == null)
             {
                 TryMineTarget();
             }
@@ -80,6 +80,7 @@ namespace MiniCraft
             {
                 return false;
             }
+            block.gameObject.SetActive(false);
             Destroy(block.gameObject);
             CurrentTarget = null;
             HideHighlight();

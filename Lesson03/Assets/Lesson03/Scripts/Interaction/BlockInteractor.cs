@@ -35,7 +35,7 @@ namespace MiniCraft
                 return;
             }
 
-            if (Input.GetMouseButtonDown(0))
+            if (Input.GetMouseButtonDown(0) && GetComponent<MiningController>() == null)
             {
                 TryMineTarget();
             }
@@ -71,13 +71,22 @@ namespace MiniCraft
             return block != null;
         }
 
-        // TODO Day 3: 파괴한 블록을 인벤토리에 넣은 뒤 제거하세요.
+        // TODO Day 3: Lesson02 채굴에 인벤토리 수집을 추가하세요.
         // Hint 1: TryGetTarget과 block.IsBreakable 조건은 이미 배운 순서로 검사합니다.
-        // Hint 2: inventory.Add(block.Type)이 성공한 경우에만 Destroy를 호출합니다.
-        // Hint 3: 대상 검사 → 파괴 가능 검사 → 아이템 추가 → 블록 제거 순서입니다.
+        // Hint 2: 아래 Lesson02 코드는 먼저 그대로 실행해 보고, inventory.Add(block.Type)을 추가합니다.
+        // Hint 3: 완성 순서는 대상 검사 → 파괴 가능 검사 → 아이템 추가 성공 → 블록 제거입니다.
         public bool TryMineTarget()
         {
-            return false;
+            if (!TryGetTarget(out _, out var block) || !block.IsBreakable)
+            {
+                return false;
+            }
+
+            block.gameObject.SetActive(false);
+            Destroy(block.gameObject);
+            CurrentTarget = null;
+            HideHighlight();
+            return true;
         }
 
         public bool TryPlaceSelected()

@@ -31,6 +31,14 @@ namespace MiniCraft
                 Inventory.Add(BlockType.Dirt, 8);
                 Inventory.Add(BlockType.Stone, 8);
             }
+
+            // Course extension setup.
+            if (blockInteractor != null && blockInteractor.GetComponent<MiningController>() == null)
+                blockInteractor.gameObject.AddComponent<MiningController>();
+            if (GetComponent<InventoryPanel>() == null)
+                gameObject.AddComponent<InventoryPanel>();
+            if (blockInteractor != null && blockInteractor.GetComponent<PlacementPreview>() == null)
+                blockInteractor.gameObject.AddComponent<PlacementPreview>();
         }
 
         private void OnDestroy()

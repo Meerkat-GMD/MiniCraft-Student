@@ -23,6 +23,7 @@ namespace MiniCraft
         [SerializeField] private BlockFeedback feedback;
 
         private InventoryModel inventory;
+        private GameObject lastPlaced;
 
         public Block CurrentTarget { get; private set; }
 
@@ -35,7 +36,7 @@ namespace MiniCraft
                 return;
             }
 
-            if (Input.GetMouseButtonDown(0))
+            if (Input.GetMouseButtonDown(0) && GetComponent<MiningController>() == null)
             {
                 TryMineTarget();
             }
@@ -43,6 +44,11 @@ namespace MiniCraft
             if (Input.GetMouseButtonDown(1))
             {
                 TryPlaceSelected();
+            }
+
+            if (Input.GetKeyDown(KeyCode.Z))
+            {
+                TryUndoPlacement();
             }
         }
 
@@ -82,6 +88,8 @@ namespace MiniCraft
             }
 
             PlayFeedback(true, hit.point, block.gameObject);
+            if (lastPlaced == block.gameObject) lastPlaced = null;
+            block.gameObject.SetActive(false);
             Destroy(block.gameObject);
             CurrentTarget = null;
             HideHighlight();
@@ -111,6 +119,7 @@ namespace MiniCraft
             }
 
             PlayFeedback(false, position, placed);
+            lastPlaced = placed;
             return true;
         }
 
@@ -149,6 +158,29 @@ namespace MiniCraft
         private void PlayFeedback(bool isMining, Vector3 position, GameObject blockObject)
         {
         }
+        public bool TryGetPlacementPreview(out Vector3 position, out bool allowed)
+        {
+            position = default;
+            allowed = false;
+            if (inventory == null || !TryGetPlacementCell(out var cell)) return false;
+            var slot = inventory.Slots[inventory.SelectedIndex];
+            if (slot.Amount <= 0) return false;
+            position = PlacementGrid.ToWorld(cell);
+            allowed = FindPrefab(slot.Type) != null && !IsPlacementBlocked(position);
+            return true;
+        }
+
+        public bool TryUndoPlacement()
+        {
+            if (inventory == null || lastPlaced == null) return false;
+            var block = lastPlaced.GetComponent<Block>();
+            if (block == null || !inventory.Add(block.Type)) return false;
+            lastPlaced.SetActive(false);
+            Destroy(lastPlaced);
+            lastPlaced = null;
+            return true;
+        }
+
         private GameObject FindPrefab(BlockType type)
         {
             foreach (var entry in blockPrefabs)
