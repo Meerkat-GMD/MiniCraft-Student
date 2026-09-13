@@ -6,23 +6,23 @@ Unity `6000.3.23f1`을 사용하는 5차시 3D 블록 게임 학생용 프로젝
 
 각 Lesson은 서로 독립된 Unity 프로젝트입니다. 수업 차시에 맞는 폴더 하나를 Unity Hub에 추가해서 엽니다.
 
-- `Lesson01`: 컨트롤러 최소 뼈대에서 이동, 시점 회전, 점프를 직접 작성
-- `Lesson02`: 블록 조준과 파기
-- `Lesson03`: 인벤토리, 핫바, 아이템 수집
-- `Lesson04`: 블록 설치와 수량 소비
-- `Lesson05`: 채굴·설치 피드백
+- `MiniCraft_Student_Lesson1`: 컨트롤러 최소 뼈대에서 이동, 시점 회전, 점프를 직접 작성
+- `MiniCraft_Student_Lesson2`: 블록 조준과 파기
+- `MiniCraft_Student_Lesson3`: 인벤토리, 핫바, 아이템 수집
+- `MiniCraft_Student_Lesson4`: 블록 설치와 수량 소비
+- `MiniCraft_Student_Lesson5`: 채굴·설치 피드백
 
 프로젝트를 연 뒤 `Assets/Lesson0N/Docs/START_HERE.md`를 먼저 읽으세요.
 
-- Lesson01은 [210분 Lesson 1 Flow](Lesson01/Assets/Lesson01/Docs/FLOW.md)를 보며 `FirstPersonController.cs`를 최소 뼈대부터 직접 작성합니다.
+- Lesson01은 [210분 Lesson 1 Flow](MiniCraft_Student_Lesson1/Assets/Lesson01/Docs/FLOW.md)를 보며 `FirstPersonController.cs`를 최소 뼈대부터 직접 작성합니다.
 - Lesson02~Lesson05는 **각 5시간 운영 목표, 휴식 별도·실제 소요 시간 미검증**로 강사와 함께 코드를 입력하며 완성합니다. TODO 외에 제공된 보조 코드도 함께 작성합니다.
 
 | 수업 | 따라 만들기 교안 | 함께 작성할 내용 |
 |---|---|---|
-| Lesson02 | [기초+확장 FLOW](Lesson02/Assets/Lesson02/Docs/FLOW.md) | 블록 데이터, Raycast, 강조 표시, 채굴, 입력 |
-| Lesson03 | [기초+확장 FLOW](Lesson03/Assets/Lesson03/Docs/FLOW.md) | 슬롯 모델, 검색·추가·소비, 핫바, 이벤트, 수집 |
-| Lesson04 | [기초+확장 FLOW](Lesson04/Assets/Lesson04/Docs/FLOW.md) | 격자·법선, 프리팹, 충돌 검사, 설치·소비 |
-| Lesson05 | [기초+확장 FLOW](Lesson05/Assets/Lesson05/Docs/FLOW.md) | 파티클, 효과음 생성·재생, 재질색, 성공 이벤트 연결 |
+| Lesson02 | [기초+확장 FLOW](MiniCraft_Student_Lesson2/Assets/Lesson02/Docs/FLOW.md) | 블록 데이터, Raycast, 강조 표시, 채굴, 입력 |
+| Lesson03 | [기초+확장 FLOW](MiniCraft_Student_Lesson3/Assets/Lesson03/Docs/FLOW.md) | 슬롯 모델, 검색·추가·소비, 핫바, 이벤트, 수집 |
+| Lesson04 | [기초+확장 FLOW](MiniCraft_Student_Lesson4/Assets/Lesson04/Docs/FLOW.md) | 격자·법선, 프리팹, 충돌 검사, 설치·소비 |
+| Lesson05 | [기초+확장 FLOW](MiniCraft_Student_Lesson5/Assets/Lesson05/Docs/FLOW.md) | 파티클, 효과음 생성·재생, 재질색, 성공 이벤트 연결 |
 
 각 FLOW는 기초편(FOUNDATION)과 새 기능 확장편(EXPANSION)으로 연결되며 입력 코드·강사 설명·동시 확인을 포함합니다. 기존 각 구간의 30분 표기는 폐기했습니다. 기존 메서드는 해당 단계에서만 교체하고 중복 추가하지 않습니다.
 
